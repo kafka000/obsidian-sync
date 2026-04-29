@@ -1,0 +1,3 @@
+display_name: Obsidian Sync
+short_description: Save Codex notes to Obsidian
+default_prompt: Sync this Codex conversation or selected notes into my Obsidian vault.
