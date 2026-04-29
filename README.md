@@ -32,7 +32,7 @@ Clone this repository into your Codex skills directory:
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-git clone https://github.com/YOUR_USERNAME/obsidian-sync.git \
+git clone https://github.com/kafka000/obsidian-sync.git \
   "${CODEX_HOME:-$HOME/.codex}/skills/obsidian-sync"
 ```
 
